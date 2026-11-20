@@ -1,0 +1,9 @@
+PsemnaldB = 90 dB
+SNRdB = 80 dB
+PzgomotdB = ?
+
+SNRdB = 10 log10 (Psemnal / Pzgomot) = 10 log10 (Psemnal / P0) - 10 log10 (Pzgomot / P0) = PsemnaldB - PzgomotdB
+
+80 = 90 - PzgomotdB
+
+PzgomotdB = 10 dB

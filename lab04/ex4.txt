@@ -1,0 +1,8 @@
+Frecventa maxima B = 200 Hz
+
+Din Frecventa Nyquist => fs > 2 * B
+
+fs > 2 * 200 = 400 HZ
+
+Deci frecventa de esantionare trebuie sa fie mai mare de 400 Hz
+
